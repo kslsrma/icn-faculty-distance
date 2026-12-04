@@ -1,4 +1,6 @@
 <!DOCTYPE html>
+<!-- ICN Faculty Distance Calculator. 4 December 2026: credit to OpenStreetMap added at the bottom of the page,
+     as the Nominatim usage policy and the OSMF attribution guidelines (page of 10 September 2026) ask. -->
 <html lang="en">
 <head>
 <meta charset="UTF-8">
@@ -19,6 +21,8 @@
   .row strong { color: #FF6B21; font-size: 1.1em; }
   .resolved { margin-top: 15px; font-size: 0.85em; color: #666; font-style: italic; }
   .error { color: #b00; margin-top: 15px; }
+  .credit { margin-top: 30px; font-size: 0.8em; color: #555; }
+  .credit a { color: #555; }
 </style>
 </head>
 <body>
@@ -30,6 +34,8 @@
 <button id="go">Calculate</button>
 
 <div id="out"></div>
+
+<footer class="credit">Address search by Nominatim. Location data &copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> contributors, under the Open Database Licence.</footer>
 
 <script>
 // Inline SVG icons — no network dependency
